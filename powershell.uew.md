@@ -1,0 +1,1 @@
+This is the basic PowerShell wordfile available from the UltraEdit site. I modified it with the command list from my PowerShell autocomplete file. The the autocomplete page for more information.
