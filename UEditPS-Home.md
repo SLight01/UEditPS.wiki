@@ -9,5 +9,5 @@ I've been using [UltraEdit] (http://www.ultraedit.com) since v6. Now that I am s
 * [UEdit_PS_Autocomplete.txt] (https://github.com/SLight01/UEditPS/wiki/UEdit_PS_Autocomplete.txt)
 
 ## Implementing the files in UltraEdit
-* Wordfiles
-* Autocomplete
+* [Wordfiles] (https://github.com/SLight01/UEditPS/wiki/Implementing-the-files-in-UltraEdit#wordfile-instructions)
+* [Autocomplete] (https://github.com/SLight01/UEditPS/wiki/Implementing-the-files-in-UltraEdit#autocomplete-instructions)
