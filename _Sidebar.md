@@ -1,4 +1,4 @@
-[UEditPS Home] (https://github.com/SLight01/UEditPS/wiki/UEditPS-Home)
+[UEditPS Home] (https://github.com/SLight01/UEditPS/wiki)
 * [UltraEdit files in this repository] (https://github.com/SLight01/UEditPS/wiki/UltraEdit-files-in-this-repository)
   - [markdown.uew] (https://github.com/SLight01/UEditPS/wiki/markdown.uew)
   - [powershell.uew] (https://github.com/SLight01/UEditPS/wiki/powershell.uew)
