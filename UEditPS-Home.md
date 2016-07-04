@@ -6,7 +6,7 @@ I've been using [UltraEdit] (http://www.ultraedit.com) since v6. Now that I am s
 ## [UltraEdit files in this repository] (https://github.com/SLight01/UEditPS/wiki/UltraEdit-files-in-this-repository)
 * [markdown.uew] (https://github.com/SLight01/UEditPS/wiki/markdown.uew)
 * [powershell.uew] (https://github.com/SLight01/UEditPS/wiki/powershell.uew)
-* [UEdit_PS_Autocomplete.txt] https://github.com/SLight01/UEditPS/wiki/UEdit_PS_Autocomplete.txt
+* [UEdit_PS_Autocomplete.txt] (https://github.com/SLight01/UEditPS/wiki/UEdit_PS_Autocomplete.txt)
 
 ## Implementing the files in UltraEdit
 * Wordfiles
