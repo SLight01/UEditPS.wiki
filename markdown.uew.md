@@ -1,0 +1,2 @@
+This is a basic wordfile for the Markdown syntax. 
+From the UltraEdit forum post [Markdown Wordfile and preview] (https://www.ultraedit.com/forums/viewtopic.php?f=9&t=13807&p=47901&hilit=markdown+wordfile#p47901) by Mofi.
