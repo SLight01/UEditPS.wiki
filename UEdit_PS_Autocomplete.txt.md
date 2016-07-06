@@ -16,6 +16,7 @@ The full list of modules follows below.
 * AssignedAccess
 * Azure
 * Azure.Storage
+* AzureADPreview
 * AzureRM.ApiManagement
 * AzureRM.Automation
 * AzureRM.Backup
@@ -50,7 +51,6 @@ The full list of modules follows below.
 * Dism
 * DnsClient
 * EventTracingManagement
-* Exchange Online (from an imported session module)
 * International
 * iSCSI
 * ISE
@@ -96,6 +96,7 @@ The full list of modules follows below.
 * PSWindowsUpdate
 * PSWorkflow
 * PSWorkflowUtility
+* RMSProtection
 * ScheduledTasks
 * SecureBoot
 * SmbShare
