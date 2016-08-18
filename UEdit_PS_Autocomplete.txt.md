@@ -9,124 +9,124 @@ Excel 2016 was used to sort $moduleList and remove duplicates.
 
 The full list of modules follows below.
 ### PowerShell module list
-*AADRM
-*AppBackgroundTask
-*AppLocker
-*AppvClient
-*Appx
-*AssignedAccess
-*Azure
-*Azure.Storage
-*AzureADPreview
-*AzureRM
-*AzureRM.ApiManagement
-*AzureRM.Automation
-*AzureRM.Backup
-*AzureRM.Batch
-*AzureRM.Cdn
-*AzureRM.CognitiveServices
-*AzureRM.Compute
-*AzureRM.DataFactories
-*AzureRM.DataLakeAnalytics
-*AzureRM.DataLakeStore
-*AzureRM.DevTestLabs
-*AzureRM.Dns
-*AzureRM.HDInsight
-*AzureRM.Insights
-*AzureRM.KeyVault
-*AzureRM.LogicApp
-*AzureRM.MachineLearning
-*AzureRM.Media
-*AzureRM.Network
-*AzureRM.NotificationHubs
-*AzureRM.OperationalInsights
-*AzureRM.PowerBIEmbedded
-*AzureRM.profile
-*AzureRM.RecoveryServices
-*AzureRM.RecoveryServices.Backup
-*AzureRM.RedisCache
-*AzureRM.Resources
-*AzureRM.Scheduler
-*AzureRM.ServerManagement
-*AzureRM.SiteRecovery
-*AzureRM.Sql
-*AzureRM.Storage
-*AzureRM.StreamAnalytics
-*AzureRM.Tags
-*AzureRM.TrafficManager
-*AzureRM.UsageAggregates
-*AzureRM.Websites
-*BitLocker
-*BitsTransfer
-*BranchCache
-*CimCmdlets
-*ConfigCI
-*Defender
-*DirectAccessClientComponents
-*Dism
-*DnsClient
-*EventTracingManagement
-*International
-*iSCSI
-*ISE
-*Kds
-*Microsoft.Online.SharePoint.PowerShell
-*Microsoft.PowerShell.Archive
-*Microsoft.PowerShell.Diagnostics
-*Microsoft.PowerShell.Host
-*Microsoft.PowerShell.LocalAccounts
-*Microsoft.PowerShell.Management
-*Microsoft.PowerShell.ODataUtils
-*Microsoft.PowerShell.Operation.Validation
-*Microsoft.PowerShell.Security
-*Microsoft.PowerShell.Utility
-*Microsoft.WSMan.Management
-*MMAgent
-*MsDtc
-*MSOnline
-*MSOnlineExtended
-*NetAdapter
-*NetConnection
-*NetEventPacketCapture
-*NetLbfo
-*NetNat
-*NetQos
-*NetSecurity
-*NetSwitchTeam
-*NetTCPIP
-*NetworkConnectivityStatus
-*NetworkSwitchManager
-*NetworkTransition
-*PackageManagement
-*PcsvDevice
-*Pester
-*PKI
-*PnpDevice
-*PowerShellGet
-*PrintManagement
-*PSDesiredStateConfiguration
-*PSDiagnostics
-*PSFTP
-*PSReadline
-*PSScheduledJob
-*PSVersion
-*PSWindowsUpdate
-*PSWorkflow
-*PSWorkflowUtility
-*RMSProtection
-*ScheduledTasks
-*SecureBoot
-*SmbShare
-*SmbWitness
-*StartLayout
-*Storage
-*TLS
-*TroubleshootingPack
-*TrustedPlatformModule
-*UEV
-*VpnClient
-*Wdac
-*WindowsDeveloperLicense
-*WindowsErrorReporting
-*WindowsSearch
-*WindowsUpdate
+* AADRM
+* AppBackgroundTask
+* AppLocker
+* AppvClient
+* Appx
+* AssignedAccess
+* Azure
+* Azure.Storage
+* AzureADPreview
+* AzureRM
+* AzureRM.ApiManagement
+* AzureRM.Automation
+* AzureRM.Backup
+* AzureRM.Batch
+* AzureRM.Cdn
+* AzureRM.CognitiveServices
+* AzureRM.Compute
+* AzureRM.DataFactories
+* AzureRM.DataLakeAnalytics
+* AzureRM.DataLakeStore
+* AzureRM.DevTestLabs
+* AzureRM.Dns
+* AzureRM.HDInsight
+* AzureRM.Insights
+* AzureRM.KeyVault
+* AzureRM.LogicApp
+* AzureRM.MachineLearning
+* AzureRM.Media
+* AzureRM.Network
+* AzureRM.NotificationHubs
+* AzureRM.OperationalInsights
+* AzureRM.PowerBIEmbedded
+* AzureRM.profile
+* AzureRM.RecoveryServices
+* AzureRM.RecoveryServices.Backup
+* AzureRM.RedisCache
+* AzureRM.Resources
+* AzureRM.Scheduler
+* AzureRM.ServerManagement
+* AzureRM.SiteRecovery
+* AzureRM.Sql
+* AzureRM.Storage
+* AzureRM.StreamAnalytics
+* AzureRM.Tags
+* AzureRM.TrafficManager
+* AzureRM.UsageAggregates
+* AzureRM.Websites
+* BitLocker
+* BitsTransfer
+* BranchCache
+* CimCmdlets
+* ConfigCI
+* Defender
+* DirectAccessClientComponents
+* Dism
+* DnsClient
+* EventTracingManagement
+* International
+* iSCSI
+* ISE
+* Kds
+* Microsoft.Online.SharePoint.PowerShell
+* Microsoft.PowerShell.Archive
+* Microsoft.PowerShell.Diagnostics
+* Microsoft.PowerShell.Host
+* Microsoft.PowerShell.LocalAccounts
+* Microsoft.PowerShell.Management
+* Microsoft.PowerShell.ODataUtils
+* Microsoft.PowerShell.Operation.Validation
+* Microsoft.PowerShell.Security
+* Microsoft.PowerShell.Utility
+* Microsoft.WSMan.Management
+* MMAgent
+* MsDtc
+* MSOnline
+* MSOnlineExtended
+* NetAdapter
+* NetConnection
+* NetEventPacketCapture
+* NetLbfo
+* NetNat
+* NetQos
+* NetSecurity
+* NetSwitchTeam
+* NetTCPIP
+* NetworkConnectivityStatus
+* NetworkSwitchManager
+* NetworkTransition
+* PackageManagement
+* PcsvDevice
+* Pester
+* PKI
+* PnpDevice
+* PowerShellGet
+* PrintManagement
+* PSDesiredStateConfiguration
+* PSDiagnostics
+* PSFTP
+* PSReadline
+* PSScheduledJob
+* PSVersion
+* PSWindowsUpdate
+* PSWorkflow
+* PSWorkflowUtility
+* RMSProtection
+* ScheduledTasks
+* SecureBoot
+* SmbShare
+* SmbWitness
+* StartLayout
+* Storage
+* TLS
+* TroubleshootingPack
+* TrustedPlatformModule
+* UEV
+* VpnClient
+* Wdac
+* WindowsDeveloperLicense
+* WindowsErrorReporting
+* WindowsSearch
+* WindowsUpdate
